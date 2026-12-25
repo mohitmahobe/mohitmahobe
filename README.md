@@ -1,16 +1,52 @@
-## Hi there 👋
 
-<!--
-**mohitmahobe/mohitmahobe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi 👋, I'm Mohit Mahobe</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">Aspiring Software Engineer | Full Stack Developer</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  MCA Student at MNNIT Allahabad
+</p>
+
+---
+
+### 👨‍💻 About Me
+
+- 🎓 Pursuing MCA from MNNIT Allahabad.
+- 💻 Interested in Full Stack Development and Software Engineering.
+- 🚀 Building projects using the MERN Stack.
+- 🧠 Practicing Data Structures and Algorithms in C++.
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+
+### 🛠️ Tech Stack
+
+**Languages:** C++, JavaScript, Java, Python
+
+**Frontend:** React.js, HTML, CSS, Tailwind CSS
+
+**Backend:** Node.js, Express.js
+
+**Database:** MongoDB, MySQL
+
+**Tools:** Git, GitHub, VS Code, Postman
+
+### 🚀 Featured Projects
+
+- **CrackIt** – AI-powered interview preparation platform.
+- **Job Portal** – Full-stack MERN application connecting job seekers and recruiters.
+
+### 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mohitmahobe&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mohitmahobe&layout=compact&theme=tokyonight)
+
+### 🤝 Connect With Me
+
+- LinkedIn: [Add your LinkedIn URL](#)
+- GitHub: https://github.com/mohitmahobe
+
+---
+
+<p align="center">
+  ⭐ Thanks for visiting my profile!
+</p>
