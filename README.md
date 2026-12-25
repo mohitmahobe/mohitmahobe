@@ -42,7 +42,7 @@
 
 ### 🤝 Connect With Me
 
-- LinkedIn: [Add your LinkedIn URL](#)
+- LinkedIn: linkedin.com/in/mohit-mahobe-7a4907324
 - GitHub: https://github.com/mohitmahobe
 
 ---
