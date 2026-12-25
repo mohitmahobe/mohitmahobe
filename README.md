@@ -33,6 +33,29 @@
 
 ---
 
+---
+
+## 💼 Open to Opportunities
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Open%20to-Internship-success?style=for-the-badge&logo=handshake&logoColor=white" />
+  <img src="https://img.shields.io/badge/Open%20to-Full--Time%20Jobs-blue?style=for-the-badge&logo=briefcase&logoColor=white" />
+</p>
+
+I am actively looking for **Internship and Full-Time Job opportunities** in Software Development.
+
+- 💻 Software Engineer / Software Developer
+- 🌐 Full Stack Developer (MERN Stack)
+- ⚙️ Backend Developer
+- 🤖 AI/ML Engineering Intern
+
+I am eager to learn, contribute to real-world projects, and grow as a Software Engineer.
+
+**📩 Feel free to connect with me for opportunities and collaborations!**
+
+---
+
+
 <!-- ================= TECH STACK ================= -->
 
 ## 🛠️ Tech Stack & Tools
